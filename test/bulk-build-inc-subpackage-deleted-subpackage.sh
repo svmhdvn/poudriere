@@ -43,7 +43,7 @@ done
 # In this test we will now disable a subpackage and ensure everything is
 # rebuilt.
 set_make_conf <<-EOF
-ports_mgmt_subpkgtest_UNSET=	EXAMPLES
+ports-mgmt_subpkgtest_UNSET=	EXAMPLES
 EOF
 
 EXPECTED_IGNORED=""
